@@ -6,7 +6,7 @@
 -- =============================================================
 
 -- ── Enums ────────────────────────────────────────────────────
-
+CREATE EXTENSION IF NOT EXISTS pgcrypto;
 CREATE TYPE arm_type AS ENUM (
   'SENATE',
   'NATIONAL_ASSEMBLY',

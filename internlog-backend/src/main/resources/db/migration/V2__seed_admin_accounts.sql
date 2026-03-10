@@ -18,7 +18,7 @@ VALUES
     gen_random_uuid(),
     'Senate Supervisor',
     'admin@senate.parliament.go.ke',
-    '$2a$12$REPLACE_WITH_REAL_BCRYPT_HASH_SENATE000000000000000000000',
+    '$2a$10$JltHhtakav1ACBLgtcI7rODmZgGOjpTk1nylXoIjAuGZSsNS6ymYC',
     'ADMIN',
     'SENATE',
     'ICT & Administration'
@@ -27,7 +27,7 @@ VALUES
     gen_random_uuid(),
     'National Assembly Supervisor',
     'admin@na.parliament.go.ke',
-    '$2a$12$REPLACE_WITH_REAL_BCRYPT_HASH_NA00000000000000000000000000',
+    '$2a$10$mfZOf5zJ/JpdnvyBSEUNge4zZcSZ.4vOslNRIf0Rw/y4X5UAZTHsi',
     'ADMIN',
     'NATIONAL_ASSEMBLY',
     'ICT & Administration'
@@ -36,7 +36,7 @@ VALUES
     gen_random_uuid(),
     'JPS Supervisor',
     'admin@jps.parliament.go.ke',
-    '$2a$12$REPLACE_WITH_REAL_BCRYPT_HASH_JPS0000000000000000000000000',
+    '$2a$10$aDYK/XOPTy7fczinWNtQ0.3uDbIvkVMLDz.cJp8Kj7h/mv6NgigRK',
     'ADMIN',
     'JOINT_PARLIAMENTARY_SERVICE',
     'ICT & Administration'

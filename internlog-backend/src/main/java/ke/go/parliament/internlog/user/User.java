@@ -50,7 +50,7 @@ public class User implements UserDetails {
     private String passwordHash;
 
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false, columnDefinition = "user_role")
+    @Column(nullable = false, columnDefinition = "UserRole")
     @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.NAMED_ENUM)
     private UserRole role;
 
@@ -59,7 +59,7 @@ public class User implements UserDetails {
      * All downstream queries scope by this value.
      */
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false, columnDefinition = "arm_type")
+    @Column(nullable = false, columnDefinition = "ArmType")
     @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.NAMED_ENUM)
     private ArmType arm;
 

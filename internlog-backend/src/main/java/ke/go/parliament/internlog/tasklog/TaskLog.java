@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import ke.go.parliament.internlog.common.ArmType;
 import ke.go.parliament.internlog.user.User;
 import lombok.*;
+//import org.hibernate.annotations.JdbcType;
+//import org.hibernate.dialect.type.PostgreSQLEnumJdbcType;
 
 import java.time.Instant;
 import java.time.LocalDate;
@@ -53,7 +55,7 @@ public class TaskLog {
      * Denormalised for fast, join-free tenant filtering.
      */
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false, columnDefinition = "arm_type")
+    @Column(nullable = false, columnDefinition = "ArmType")
     @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.NAMED_ENUM)
     private ArmType arm;
 
